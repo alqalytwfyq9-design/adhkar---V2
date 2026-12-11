@@ -1,0 +1,13 @@
+{
+  "name": "nur-islam",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Nur Islam website - lightweight Node.js static server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
