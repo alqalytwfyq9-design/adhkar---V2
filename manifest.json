@@ -1,8 +1,23 @@
-"icons": [
-  {
-    "src": "/icon-512.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "any"
-  }
-]
+
+{
+  "id": "/adhkar-muslim",
+  "name": "أذكار مسلم",
+  "short_name": "أذكار مسلم",
+  "description": "تطبيق أذكار مسلم للقرآن والأذكار والتسبيح ومواقيت الصلاة",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06191a",
+  "theme_color": "#06191a",
+  "scope": "/adhkar---V2/",
+  "start_url": "/adhkar---V2/",
+  "icons": [
+    {
+      "src": "https://alqalytwfyq9-design.github.io/adhkar---V2/icon-512.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
